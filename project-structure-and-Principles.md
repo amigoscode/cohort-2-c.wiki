@@ -32,7 +32,7 @@ Database Lock ~ needs more thought
 **Code Practice:**
 * Camel Casing for variables
 * DTO (Data Transfer Object) is used for/with Entities to send back to the user
-* VM (View Model) data coming from the front-end
+* VM (View Model) data coming from the Clients (front-end Or REST Client)
 * All classes should implement serializable
 * constructor injection
 * All relationships should be lazily fetched
