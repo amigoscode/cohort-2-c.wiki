@@ -51,6 +51,19 @@ Admin: responsible for User management and system configuration system analysis
 * As a system I want the users to search on the following categories (region, company, type, model, price, production year, rating)
 * As a system I want to be able to send a notification to car providers and clients
 
+# Non-Functional Requirements
+* Observability: Logging, Monitoring, Alerting through Slack or discord
+* The API should be secure and protect against common web attacks
+* Auditing
+* The API should have a response time of less than 500ms
+* Rest docs swagger/open-API
+* High availability: 99.0 %
+* RPO (Recovery point objective) - 2 days, RTO (Recovery time objective) - 2 days
+* Error handling
+* Database Migration
+* Testing
+
+# Diagrams
 
 
 
