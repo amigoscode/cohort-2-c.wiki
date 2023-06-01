@@ -30,12 +30,13 @@ Database Lock ~ needs more thought
 * Integration Tests
 
 **Code Practice:**
-* Camel casing for variables
+* Camel Casing for variables
 * DTO (Data Transfer Object) is used for/with Entities to send back to the user
 * VM (View Model) data coming from the front-end
 * All classes should implement serializable
 * constructor injection
-* All relationships should be lazily fetched 
+* All relationships should be lazily fetched
+
 
 
 **Principles:**
