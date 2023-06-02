@@ -1,6 +1,6 @@
 **Package by feature Example**
 * Customer
-* CustomerConroller
+* CustomerController
 * CustomerRepo
 * CustomerService
 
