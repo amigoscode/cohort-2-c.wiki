@@ -30,7 +30,7 @@ Our objective is to develop a comprehensive rent car aggregator web app that sea
 * As a client I want to be able to rate and write a review for a car provider
 
 ## Car Provider
-* As a Car Provider I want to be able to make my cars available for renting 
+* As a Car Provider I want to be able to make my cars available for renting (add my cars to the system)
 * As a Car Provider I want to be able to upload my car's information through an Excel sheet
 * As a Car Provider I want to be able to pay to be as top as possible in the search
 * As a Car Provider I want to be able to generate coupons for limited uses or timeframe 
