@@ -63,6 +63,20 @@ Our objective is to develop a comprehensive rent car aggregator web app that sea
 * Database Migration
 * Testing
 
+# API design
+## User
+* GET: api/v1/users
+* GET: api/v1/users/{id}
+* POST:api/v1/users/registration
+* PUT: api/v1/users/{id}
+* DELETE: api/v1/users/{id}
+* GET: api/v1/users/{id}/cars
+* GET: api/v1/users/{id}/cars/{carId}
+* PUT: api/v1/users/{id}/activate
+* PUT: api/v1/users/{id}/deactivate
+
+
+
 # Diagrams
 ## ERD
 ![Car Rentals](https://github.com/amigoscode/cohort-2-c/assets/46419822/daef417a-717d-4e71-8fb4-0e238f8abc54)
