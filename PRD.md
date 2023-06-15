@@ -12,9 +12,9 @@ Our objective is to develop a comprehensive rent car aggregator web app that sea
 * Notification
 
 # User Personas
-Car Provider: it is responsible for supplying cars for rentals 
-Client: the person who is looking for a rental car in a particular region that fits their requirements based on (rating, price, insurance, availability dates, ...etc)
-Admin: responsible for User management and system configuration system analysis 
+* Car Provider: it is responsible for supplying cars for rentals 
+* Client: the person who is looking for a rental car in a particular region that fits their requirements based on (rating, price, insurance, availability dates, ...etc)
+* Admin: responsible for User management and system configuration system analysis 
 
 # Functional Requirements
 ## Client
