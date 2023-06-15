@@ -64,6 +64,8 @@ Admin: responsible for User management and system configuration system analysis
 * Testing
 
 # Diagrams
+## ERD
+![Car Rentals](https://github.com/amigoscode/cohort-2-c/assets/46419822/daef417a-717d-4e71-8fb4-0e238f8abc54)
 
 
 
