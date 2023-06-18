@@ -38,7 +38,6 @@ Our objective is to develop a comprehensive rent car aggregator web app that sea
 * As a Car Provider I want to be able to change my car's availability for renting
 * As a Car Provider I want to be able to search through my cars
 
-
 ## Admin
 * As an Admin I want to be able to enable/disable users (car providers or clients)
 * As an Admin I want to be able to see how many clients register in the system
@@ -71,6 +70,13 @@ Our objective is to develop a comprehensive rent car aggregator web app that sea
 * DELETE: api/v1/users/{id}
 * GET: api/v1/users/{id}/cars
 * GET: api/v1/users/{id}/cars/{carId}
+
+## Car-Provider
+* GET: api/v1/car-providers
+* GET: api/v1/car-providers/{id}
+* PUT: api/v1/car-providers/{id}
+* POST: api/v1/car-providers
+* DELETE: api/v1/car-providers/{id}
 
 ## Registration
 * POST: api/v1/registrations/users
