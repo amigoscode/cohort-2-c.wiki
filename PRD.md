@@ -78,7 +78,7 @@ Our objective is to develop a comprehensive rent car aggregator web app that sea
 * POST: api/v1/car-providers
 * DELETE: api/v1/car-providers/{id}
 
-# Coupon
+## Coupon
 * GET: api/v1/coupons
 * GET: api/v1/coupons/{id}
 * DELETE: api/v1/coupons/{id}
