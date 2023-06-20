@@ -95,6 +95,8 @@ Our objective is to develop a comprehensive rent car aggregator web app that sea
 
 # Diagrams
 ## ERD
+**Link**: https://dbdiagram.io/d/647c9bcf722eb774945c6b83
+
 ![Car Rentals](https://github.com/amigoscode/cohort-2-c/assets/46419822/daef417a-717d-4e71-8fb4-0e238f8abc54)
 
 
